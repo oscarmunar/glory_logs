@@ -1,5 +1,5 @@
 # Process logs
-AI POC - Basic Colab Notebook to process and get patterns from a group of text plane files.
+POC Basic Colab Notebook generated supported by AI to process and get patterns from a group of text plane files.
 
 Prompt used:
 
